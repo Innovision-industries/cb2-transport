@@ -18,9 +18,8 @@
   <meta property="og:image:alt" content="CB2 Transport sur fond bleu nuit">
   <link rel="icon" href="assets/icon.svg">
   <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="transfer.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
 <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
@@ -50,9 +49,9 @@
         <h1>Votre logo,<br>prêt à l’emploi.</h1>
         <p class="lead">De la signature d’e-mail au marquage de vos véhicules, retrouvez votre logo au format adapté à chaque usage.</p>
         <div class="actions">
-          <button class="primary" data-view="logo" id="preview">Découvrir le logo <svg><use href="#arrow"/></svg></button>
-          <a class="primary" id="transfer" target="_blank" rel="noopener noreferrer" hidden>Télécharger le dossier <svg><use href="#down"/></svg></a>
-          <p id="status">Aperçu du dossier <i>·</i> 18 fichiers</p>
+          <a class="primary" id="transfer" href="https://we.tl/t-b9aZmAbO2R64oupA" target="_blank" rel="noopener noreferrer" aria-describedby="status"><svg aria-hidden="true"><use href="#down"/></svg> Télécharger le dossier</a>
+          <button class="primary secondary" data-view="logo" id="preview">Découvrir le logo <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <p id="status">ZIP <i>·</i> 18 fichiers <i>·</i> via WeTransfer</p>
         </div>
       </section>
       <section class="files" aria-label="Contenu du dossier">

@@ -26,13 +26,3 @@ dialog.addEventListener("click", (e) => {
   const r = dialog.getBoundingClientRect();
   if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close();
 });
-if (window.cb2Transfer) {
-  const url = new URL(window.cb2Transfer);
-  if (url.protocol === "https:" && /^(we\.tl|([a-z0-9-]+\.)*wetransfer\.com)$/.test(url.hostname)) {
-    const link = document.querySelector("#transfer");
-    link.href = url.href;
-    link.hidden = false;
-    document.querySelector("#preview").hidden = true;
-    document.querySelector("#status").textContent = "ZIP · 616 Ko · 18 fichiers via WeTransfer";
-  }
-}
